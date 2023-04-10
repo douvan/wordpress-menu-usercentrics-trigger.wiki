@@ -1,10 +1,8 @@
-Welcome to the wordpress-menu-usercentrics-trigger wiki!
-
 How to trigger Usercentrics Policy Settings Link javascript from a WordPress menu item.
 
 1/ Create a custom CSS class for your menu item:
-    a/ In the "CSS Classes" field, add a custom class (e.g., "trigger-js").
-    b/ Link = #
+    a/ WrodPress Dashboard > Appearance > Menus: Add a Custom Link. 
+    b/ In the "CSS Classes" field, add a custom class (e.g., "trigger-js"). Navigation Label = Privacy Settings, Link = #
 	c/ Click "Save Menu" to save your changes.
 
 
@@ -34,4 +32,3 @@ function my_custom_menu_item_scripts() {
 }
 add_action('wp_enqueue_scripts', 'my_custom_menu_item_scripts');
 ?>
-
